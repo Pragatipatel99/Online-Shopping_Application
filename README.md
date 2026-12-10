@@ -1,10 +1,10 @@
-# 🛒 [App Name] - Online Shopping Application
+# 🛒  Online Shopping Application
 
 A modern, full-stack e-commerce web/mobile application designed to provide a seamless online shopping experience. Users can browse products, filter by categories, manage their shopping cart, and complete secure checkouts.
 
 ---
 
-## ✨ Features
+##Features
 
 ### User Features
 * **User Authentication:** Secure sign-up, login, and profile management (JWT / OAuth).
